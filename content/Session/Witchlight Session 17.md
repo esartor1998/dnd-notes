@@ -1,1 +1,7 @@
 The beginning of this session is the combat, with the Deadly Hag [[Skibidi Toilet]] which we encountered at the end of the last session.
+
+After being stumped multiple times, failing hallow, wasting Divine Intervention, and having [[Azargon Magna|Azargon]]'s entire plan foiled by the hag's evil attack, the real hags all plane shift into our zone, blinking around in the time paradox that they've created. [[Endelyn Moongrave]] says "Stop. You have time to do the right thing. As soon as you go back to the present, your mistakes are locked".
+
+Anyways, there's lots of fighting, and the party is getting their shit absolutely rocked. Then, [[../Characters/NPCs/Tasha|Tasha]] arrives with a Unicorn which the party literally just doesn't know comes with a huge amount of lair boons, completely shifting the tides of the combat. 
+
+[[Fionn Drake|Doc]] silences and [[Azargon Magna|Azargon]] dimension doors the other room, trapping the hags within it, and [[Soren]] and [[Leroux Whitelaw|Leroux]] kill [[Endelyn Moongrave]] permanently. The combat is going great until our man [[Azargon Magna|Azargon]] drops the wall of force holding the hags within their beating chamber, allowing one to (almost) escape with the cauldron. The party is able to stop her but this bitch is slippery.
