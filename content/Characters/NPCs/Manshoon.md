@@ -1,0 +1,1 @@
+Formerly an enslaved Thayan child whose friends were killed by the Red Wizards of Thay... or something, someone is going to have to remind me of the lore not going to lie I kinda forget all of it.

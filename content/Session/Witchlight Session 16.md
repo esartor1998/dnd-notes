@@ -14,6 +14,6 @@ Entering the palace, the cauldron is 3 feet across and 80 pounds. It has cats an
 
 Eric finally gets to take a long rest.
 
-Soren establishes that the deer is actually [[Wrath]] (one of [[Zybilna|Zybilna's]] two guardians with [[Envy]]). We learn nothing concrete from him, other than that everything he said he believes to be true.
+Soren establishes that [[Zybilna|the deer]] is actually [[Wrath]] (one of [[Zybilna|Zybilna's]] two guardians with [[Envy]]). We learn nothing concrete from him, other than that everything he said he believes to be true.
 
 After the long rest, we take the cauldron, hint to the dragon that it can escape on our way out, and immediately start searching for the captured children. It takes us 26 minutes to find them. [[Soren]] immediately starts casting Teleportation Circle to the Seelie Court to get the children out of here. We successfully evacuate the children, and then the hag of the past shows up, asks us if we know what stealing the cauldron means, and then we roll initiative.

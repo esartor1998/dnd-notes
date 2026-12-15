@@ -2,7 +2,7 @@ The party finds themselves, after leaving the previous puzzle, in a supersized D
 
 To initiate combat, the wildfire spirit teleports the team's queen and king to the center of the board. Then, the opponent takes a legendary action, the effect of which we cannot know since the whole board is vision-blocked from us. Then, [[Soren]] the bishop warps to a similar area, blessing us as he passes, but also moves his full movement across the entire board, spotting the entire other party and identifying them better than [[Fionn Drake|Doc]] ever could have as a beetle. There are a lot of legendary actions and shit happening, and the enemy is shapeshifted into a bat who can see us all easily and target those (that it can legally target). Very interesting. Our king [[Azargon Magna|Azargon]] runs directly at the enemy team, and attempts to kill them all in one go.
 
-> **Leroux**: If I reach the end of the board as a pawn, do I undergo bimbofication or was that just banter earlier
+> **[[Leroux Whitelaw|Leroux]]**: If I reach the end of the board as a pawn, do I undergo bimbofication or was that just banter earlier
 > **Soren**: You do become a queen, yes
 > Connor confirmed
 > **Doc**: we dont know if bimbofication is real
