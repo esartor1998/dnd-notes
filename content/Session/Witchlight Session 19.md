@@ -14,3 +14,5 @@ Some man (the party knows it to be [[Manshoon]]'s Sadness) who seems to have liv
 Combat ensues and there is fighting. Some might call it gameplay, who knows.
 
 The dragons eventually disappear, reneging on whatever deal they'd made with Sadness because the situation (specifically [[Azargon Magna|Azargon]] hitting people in the balls) was too dangerous for them. On his last stand, Sadness predictably teleports to the third floor of his lair, and the party flies up upon the back of Azargooner to finish that fool off.
+
+We find a buncha loot.
